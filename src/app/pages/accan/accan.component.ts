@@ -1,4 +1,4 @@
-import {Component, OnInit} from '@angular/core';
+import {Component, OnInit, ChangeDetectionStrategy} from '@angular/core';
 import {Observable} from 'rxjs';
 import {Stack} from '../../services/stacks/stack';
 import {StacksService} from '../../services/stacks/stacks.service';
@@ -13,6 +13,7 @@ import {tap} from 'rxjs/operators';
   selector: 'app-accan',
   templateUrl: './accan.component.html',
   styleUrls: ['./accan.component.sass'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   animations: [
     trigger("cardFlip", [
       state(

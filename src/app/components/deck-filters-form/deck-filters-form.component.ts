@@ -1,4 +1,4 @@
-import { AfterViewInit, Component, EventEmitter, Input, OnInit, Output, ViewChild } from '@angular/core';
+import { AfterViewInit, Component, EventEmitter, Input, OnInit, Output, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { CardDisplayEnum } from '../mem-deck-trainer/card-display.enum';
 import { DeckStateEnum } from '../mem-deck-trainer/deck-state.enum';
 import { DeckFilters } from '../../services/stacks/deck-filters';
@@ -32,6 +32,7 @@ class CrossFieldErrorMatcher implements ErrorStateMatcher {
   standalone: false,
   selector: 'app-deck-filters-form',
   templateUrl: './deck-filters-form.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./deck-filters-form.component.sass']
 })
 export class DeckFiltersFormComponent implements OnInit, AfterViewInit {
