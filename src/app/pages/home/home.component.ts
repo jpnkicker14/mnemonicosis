@@ -1,4 +1,4 @@
-import {ChangeDetectorRef, Component, OnInit} from '@angular/core';
+import {ChangeDetectorRef, Component, OnInit, ChangeDetectionStrategy} from '@angular/core';
 import {Stack} from '../../services/stacks/stack';
 import {StacksService} from '../../services/stacks/stacks.service';
 import {Observable} from 'rxjs';
@@ -10,6 +10,7 @@ import {Card} from '../../services/stacks/card';
   standalone: false,
   selector: 'app-home',
   templateUrl: './home.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./home.component.sass']
 })
 export class HomeComponent implements OnInit {

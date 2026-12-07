@@ -1,4 +1,4 @@
-import {Component, OnInit} from '@angular/core';
+import {Component, OnInit, ChangeDetectionStrategy} from '@angular/core';
 import {StacksService} from './services/stacks/stacks.service';
 import {Stack} from './services/stacks/stack';
 import {ActivatedRoute, Params, Router} from '@angular/router';
@@ -10,6 +10,7 @@ import {Observable} from 'rxjs';
   standalone: false,
   selector: 'app-root',
   templateUrl: './app.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./app.component.sass']
 })
 export class AppComponent implements OnInit {

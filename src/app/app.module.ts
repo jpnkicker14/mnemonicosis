@@ -11,7 +11,7 @@ import {MatIconModule} from '@angular/material/icon';
 import {MatButtonModule} from '@angular/material/button';
 import {MatMenuModule} from '@angular/material/menu';
 import {CommonModule, TitleCasePipe} from '@angular/common';
-import {provideHttpClient, withInterceptorsFromDi} from '@angular/common/http';
+import {provideHttpClient, withInterceptorsFromDi, withXhr} from '@angular/common/http';
 import {MatSidenavModule} from '@angular/material/sidenav';
 import {MatListModule} from '@angular/material/list';
 import {MatFormFieldModule} from '@angular/material/form-field';
@@ -92,7 +92,7 @@ import { BeatClockComponent } from './pages/games/beat-clock/beat-clock.componen
         MatExpansionModule,
         MatTooltipModule
     ],
-  providers: [TitleCasePipe, provideHttpClient(withInterceptorsFromDi())],
+  providers: [TitleCasePipe, provideHttpClient(withXhr(), withInterceptorsFromDi())],
   bootstrap: [AppComponent]
 })
 export class AppModule {
