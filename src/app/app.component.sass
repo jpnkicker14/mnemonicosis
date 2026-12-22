@@ -1,0 +1,37 @@
+.spacer
+  flex: 1 1 auto
+
+.navbar-container
+  display: flex
+  flex-direction: column
+  position: absolute
+  top: 0
+  bottom: 0
+  left: 0
+  right: 0
+
+.navbar-is-mobile .navbar
+  position: fixed
+  z-index: 2
+
+.navbar
+  z-index: 2
+
+.navbar-sidenav-container
+  flex: 1
+
+.navbar-is-mobile .navbar-sidenav-container
+  flex: 1 0 auto
+
+mat-sidenav
+  width: 220px !important
+  box-shadow: 4px 0 24px rgba(0, 0, 0, 0.4) !important
+
+.brand-icon
+  vertical-align: middle
+
+.disabled
+  cursor: not-allowed !important
+  pointer-events: none
+  opacity: 0.35
+  text-decoration: none

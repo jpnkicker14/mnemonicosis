@@ -1,0 +1,47 @@
+.container
+  margin-top: 16px
+
+.card-display
+  margin-top: 24px
+  margin-bottom: 24px
+
+.card
+  border-radius: 14px
+  min-height: 460px
+  width: 320px
+  cursor: pointer
+  position: relative
+  transform-style: preserve-3d
+  overflow: visible
+
+.play-icon
+  height: 56px !important
+  width: 56px !important
+  font-size: 56px !important
+
+.face
+  display: block
+  position: absolute
+  width: 100%
+  height: 100%
+  border-radius: inherit
+  backface-visibility: hidden
+  padding: 20px
+
+  > img
+    width: 100%
+    height: 100%
+    object-fit: scale-down
+    border-radius: inherit
+
+  > button
+    backface-visibility: hidden
+
+.front
+  transform: rotateY(180deg)
+
+.sound
+  display: flex
+  align-items: center
+  justify-content: center
+  height: 100%
