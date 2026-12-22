@@ -1,4 +1,4 @@
-import {Component, Inject, OnInit} from '@angular/core';
+import {Component, Inject, OnInit, ChangeDetectionStrategy} from '@angular/core';
 import {MAT_DIALOG_DATA} from '@angular/material/dialog';
 import {Card} from '../../services/stacks/card';
 
@@ -6,6 +6,7 @@ import {Card} from '../../services/stacks/card';
   standalone: false,
   selector: 'app-spread-dialog',
   templateUrl: './spread-dialog.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./spread-dialog.component.sass']
 })
 export class SpreadDialogComponent implements OnInit {

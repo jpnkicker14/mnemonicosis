@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import {StacksService} from '../../services/stacks/stacks.service';
 import {Observable} from 'rxjs';
 import {Stack} from '../../services/stacks/stack';
@@ -7,6 +7,7 @@ import {Stack} from '../../services/stacks/stack';
   standalone: false,
   selector: 'app-trainer',
   templateUrl: './trainer.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./trainer.component.sass']
 })
 export class TrainerComponent implements OnInit {

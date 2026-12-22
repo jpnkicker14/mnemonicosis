@@ -1,4 +1,4 @@
-import {AfterViewInit, Component, Input, OnChanges, OnInit, SimpleChanges, ViewChild} from '@angular/core';
+import {AfterViewInit, Component, Input, OnChanges, OnInit, SimpleChanges, ViewChild, ChangeDetectionStrategy} from '@angular/core';
 import {Stack} from '../../services/stacks/stack';
 import {StacksService} from '../../services/stacks/stacks.service';
 import {DeckStateEnum} from './deck-state.enum';
@@ -19,6 +19,7 @@ import {CardDisplayDetails} from '../../services/stacks/enums/card-display-detai
   selector: 'app-mem-deck-trainer',
   templateUrl: './mem-deck-trainer.component.html',
   styleUrls: ['./mem-deck-trainer.component.sass'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   animations: [
     trigger("cardFlip", [
       state(

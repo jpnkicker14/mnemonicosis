@@ -1,4 +1,4 @@
-import {Component, OnInit} from '@angular/core';
+import {Component, OnInit, ChangeDetectionStrategy} from '@angular/core';
 import {NameService} from '../../services/name/name.service';
 import {ActivatedRoute, Params, Router} from '@angular/router';
 import {StacksService} from '../../services/stacks/stacks.service';
@@ -24,6 +24,7 @@ interface NewCardInfo {
   selector: 'app-mnemonicosis',
   templateUrl: './mnemonicosis.component.html',
   styleUrls: ['./mnemonicosis.component.sass'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   animations: [
     trigger("cardFlip", [
       state(

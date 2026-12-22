@@ -1,4 +1,4 @@
-import { ChangeDetectorRef, Component, OnDestroy, OnInit } from '@angular/core';
+import { ChangeDetectorRef, Component, OnDestroy, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { interval, Subscription } from 'rxjs';
 import { CardDisplayEnum } from 'src/app/components/mem-deck-trainer/card-display.enum';
 import { Card } from 'src/app/services/stacks/card';
@@ -15,6 +15,7 @@ export type Direction = 'card' | 'position';
   standalone: false,
   selector: 'app-beat-clock',
   templateUrl: './beat-clock.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./beat-clock.component.sass']
 })
 export class BeatClockComponent implements OnInit, OnDestroy {

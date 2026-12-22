@@ -32,7 +32,7 @@
         <!-- Stack selector -->
         <mat-form-field appearance="fill" style="padding:12px 12px 4px;width:100%">
           <mat-label>Stack</mat-label>
-          <mat-select [ngModel]="(selectedStack$ | async)?.id"
+          <mat-select [ngModel]="$safeNavigationMigration((selectedStack$ | async)?.id)"
                       (ngModelChange)="stackChangeHandler($event)"
                       [ngModelOptions]="{standalone: true}">
             <mat-optgroup *ngFor="let group of groupedStacks" [label]="group.name">
@@ -45,7 +45,7 @@
 
         <a mat-list-item routerLinkActive="active"
            routerLink="/home"
-           [queryParams]="{id: (selectedStack$ | async)?.id}">
+           [queryParams]="{id: $safeNavigationMigration((selectedStack$ | async)?.id)}">
           <mat-icon matListItemIcon>grid_view</mat-icon>
           <span matListItemTitle>Spread View</span>
         </a>
@@ -54,23 +54,23 @@
 
         <a mat-list-item routerLinkActive="active"
            routerLink="/trainer"
-           [queryParams]="{id: (selectedStack$ | async)?.id}">
+           [queryParams]="{id: $safeNavigationMigration((selectedStack$ | async)?.id)}">
           <mat-icon matListItemIcon>school</mat-icon>
           <span matListItemTitle>Stack Trainer</span>
         </a>
 
         <a mat-list-item routerLinkActive="active"
            routerLink="/mnemonicosis"
-           [ngClass]="{'disabled': (selectedStack$ | async)?.isCyclical}"
-           [queryParams]="{id: (selectedStack$ | async)?.id}">
+           [ngClass]="{'disabled': $safeNavigationMigration((selectedStack$ | async)?.isCyclical)}"
+           [queryParams]="{id: $safeNavigationMigration((selectedStack$ | async)?.id)}">
           <mat-icon matListItemIcon>person_search</mat-icon>
           <span matListItemTitle>Mnemonicosis</span>
         </a>
 
         <a mat-list-item routerLinkActive="active"
            routerLink="/accan"
-           [ngClass]="{'disabled': (selectedStack$ | async)?.isCyclical}"
-           [queryParams]="{id: (selectedStack$ | async)?.id}">
+           [ngClass]="{'disabled': $safeNavigationMigration((selectedStack$ | async)?.isCyclical)}"
+           [queryParams]="{id: $safeNavigationMigration((selectedStack$ | async)?.id)}">
           <mat-icon matListItemIcon>swap_vert</mat-icon>
           <span matListItemTitle>ACCAN</span>
         </a>
@@ -79,7 +79,7 @@
 
         <a mat-list-item routerLinkActive="active"
            routerLink="/beat-clock"
-           [queryParams]="{id: (selectedStack$ | async)?.id}">
+           [queryParams]="{id: $safeNavigationMigration((selectedStack$ | async)?.id)}">
           <mat-icon matListItemIcon>timer</mat-icon>
           <span matListItemTitle>Beat the Clock</span>
         </a>
